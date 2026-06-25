@@ -1,0 +1,10 @@
+package com.NoDI;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+        UserController userController = new UserController();
+        userController.createUser("Welcome to our service!", "gmail");
+    }
+}
